@@ -16,7 +16,7 @@ The docs state: $GABLE is community-created, the game controls no token authorit
 
 ## One data point I checked myself
 
-From the DexScreener API on 11 December 2026: $GABLE trades at about $0.0000195, market cap near $18,800. Liquidity is thin — ~$8,292 in the Meteora GABLE/SOL pool and ~$3,055 in the Raydium ESF/GABLE pool (~$11,350 combined) — and 24h volume was ~$385 (23 buys, 21 sells). Thin liquidity means small trades move the price.
+From the DexScreener API on 11 December 2026: $GABLE trades at about $0.0000195, market cap near $18,800. Liquidity is thin — ~$8,292 in the Meteora GABLE/SOL pool and ~$3,055 in the Raydium ESF/GABLE pool (~$11,350 combined) — and 24h volume was ~$385 (21 buys, 21 sells). Thin liquidity means small trades move the price.
 
 ## What is coming — announced vs. my expectations
 
