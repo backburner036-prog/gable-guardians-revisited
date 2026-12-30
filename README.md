@@ -1,3 +1,6 @@
 # gable guardians revisited
 
+**Docs:** [FAQ](FAQ.md) · [AGENTS.md](AGENTS.md) · [CHANGELOG](CHANGELOG.md)
+
+
 Gable Guardians Revisited: What's Next for $GABLE — analysis for a Mycelium Finance bounty (Taskmarket TSK-A6KDPV3S)
