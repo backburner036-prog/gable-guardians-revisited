@@ -12,3 +12,5 @@ jobs:
           test -s article.md
           test -s index.html
           grep -qi 'gable' article.md
+      - name: Repository smoke check
+        run: python3 tests/smoke.py
